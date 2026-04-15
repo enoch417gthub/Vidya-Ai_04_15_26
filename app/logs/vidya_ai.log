@@ -1,0 +1,26 @@
+2026-04-11 12:30:02.062 | INFO     | __main__:start_backend:27 - Starting FastAPI backend on http://127.0.0.1:8000
+2026-04-11 12:30:02.062 | INFO     | __main__:main:61 - Waiting for backend to start...
+2026-04-11 12:30:05.623 | INFO     | __main__:wait_for_backend:50 - Waiting for backend... (1/30)
+2026-04-11 12:30:08.947 | INFO     | __main__:wait_for_backend:50 - Waiting for backend... (2/30)
+2026-04-11 12:30:12.272 | INFO     | __main__:wait_for_backend:50 - Waiting for backend... (3/30)
+2026-04-11 12:30:15.593 | INFO     | __main__:wait_for_backend:50 - Waiting for backend... (4/30)
+2026-04-11 12:30:15.763 | INFO     | app.api.main:lifespan:21 - Starting VIDYA AI backend...
+2026-04-11 12:30:15.796 | INFO     | app.api.main:lifespan:23 - Database ready
+2026-04-11 12:30:15.904 | INFO     | __main__:main:67 - Backend ready!
+2026-04-11 12:32:10.460 | INFO     | __main__:start_backend:27 - Starting FastAPI backend on http://127.0.0.1:8000
+2026-04-11 12:32:10.460 | INFO     | __main__:main:61 - Waiting for backend to start...
+2026-04-11 12:32:13.961 | INFO     | __main__:wait_for_backend:50 - Waiting for backend... (1/30)
+2026-04-11 12:32:15.692 | INFO     | app.api.main:lifespan:21 - Starting VIDYA AI backend...
+2026-04-11 12:32:15.708 | INFO     | app.api.main:lifespan:23 - Database ready
+2026-04-11 12:32:15.834 | INFO     | __main__:main:67 - Backend ready!
+2026-04-11 12:32:16.370 | INFO     | __main__:main:80 - VIDYA AI UI started successfully
+2026-04-14 18:55:04.956 | INFO     | __main__:start_backend:27 - Starting FastAPI backend on http://127.0.0.1:8000
+2026-04-14 18:55:04.956 | INFO     | __main__:main:61 - Waiting for backend to start...
+2026-04-14 18:55:08.533 | INFO     | __main__:wait_for_backend:50 - Waiting for backend... (1/30)
+2026-04-14 18:55:11.854 | INFO     | __main__:wait_for_backend:50 - Waiting for backend... (2/30)
+2026-04-14 18:55:15.195 | INFO     | __main__:wait_for_backend:50 - Waiting for backend... (3/30)
+2026-04-14 18:55:18.520 | INFO     | __main__:wait_for_backend:50 - Waiting for backend... (4/30)
+2026-04-14 18:55:19.989 | INFO     | app.api.main:lifespan:21 - Starting VIDYA AI backend...
+2026-04-14 18:55:19.996 | INFO     | app.api.main:lifespan:23 - Database ready
+2026-04-14 18:55:20.362 | INFO     | __main__:main:67 - Backend ready!
+2026-04-14 18:55:21.186 | INFO     | __main__:main:80 - VIDYA AI UI started successfully
